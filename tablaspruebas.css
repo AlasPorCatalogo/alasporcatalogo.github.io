@@ -13,6 +13,13 @@
     animation-delay: 0.1s;
 }
 
+* {
+  scroll-margin-top: var(--sticky-searcher);
+}
+table {
+  scroll-margin-top: calc(var(--sticky-searcher) + 3.6rem);
+}
+
 span.Informacion {
 	color: #3986ac;
 }
