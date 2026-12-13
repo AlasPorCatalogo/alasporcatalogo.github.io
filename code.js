@@ -6,6 +6,7 @@ var listazonas,
  logElement,
  ZonaNoEncontrada,
  formElement,
+ stickyMargin,
  inputElement,
  ZonaInterpretada,
  ConteoTransparencia,
@@ -96,6 +97,10 @@ function ManejarLocalStorage() {
   QuitarCiudades.value = 'Añadir ciudades a la tabla';
   document.documentElement.classList.add("SinCiudades")
  }
+ if (AxCCiudades !== null) {
+  QuitarRepartos.value = 'Añadir días de reparto a la tabla';
+  document.documentElement.classList.add("SinRepartos")
+ }
  QuitarCiudades.addEventListener("click", (Event)=>{QuitarCosasDeLaTabla(Event,"Ciudades","ciudades","SinCiudades")});
  QuitarTelefonos.addEventListener("click", (Event)=>{QuitarCosasDeLaTabla(Event,"Telefonos","teléfonos","SinTelefonos")});
  QuitarRepartos.addEventListener("click", (Event) => {QuitarCosasDeLaTabla(Event,"Repartos","días de reparto","SinRepartos")});
@@ -111,6 +116,8 @@ function definicionvariables() {
  ConteoTeclado = 0;
  ZonaNoEncontrada = 0;
  resizing = false;
+ stickyMargin = document.createElement("style");
+ document.documentElement.appendChild(stickyMargin);
  formElement = document.getElementById("busqueda");
  logElement = document.getElementById("tecsto");
  inputElement = document.getElementById("zona");
@@ -271,11 +278,9 @@ function quitarclases(celdarevisada) {
 
 
 function scrollcelda() {
+	stickyMargin.textContent = `:root{--sticky-searcher: ${formElement.scrollHeight}px;}`;
  let Celda = document.getElementById(ListaCeldasScrollPendiente[0]);
  Celda.scrollIntoView({ behavior: "smooth", block: ScrollArribaOCentro});
- if (ScrollArribaOCentro == 'start') {
-  setTimeout(function() {ScrollPersonalizable(-144,0,"smooth");}, 875);
- }
  ListaCeldasScrollPendiente.shift();
 }
 
@@ -365,16 +370,6 @@ function AgregarDetallesDeZonas() {
 }
 
 //Parte visual de los buscadores
-
-
-function ScrollPersonalizable(Top,Left,Bottom) {
- window.scrollBy({
-   top: Top,
-   left: Left,
-   behavior: Bottom,
- });
-}
-
 
 function SiguienteCelda(zona = ListaCeldasScrollPendiente[0],zonaElemento,Bloque,encabezadoColumna,DiaCierre) {
  mostrarzona(zona, true);
@@ -1647,7 +1642,8 @@ const NuevaListaDeZonas = {
 	),
 	"17-18": new Zona(
 		"Puebla, Puebla",
-		"2224354829"
+		"2224354829",
+		"4"
 	),
 	"17-28": new Zona(
 		"Oaxaca, Oaxaca",
@@ -1764,7 +1760,9 @@ const NuevaListaDeZonas = {
 		"5540275326"
 	),
 	"19-30": new Zona(
-		"Tlalnepantla, EdoMex"
+		"Tlalnepantla, EdoMex",
+		"",
+		"4"
 	),
 	"19-31": new Zona(
 		"",
@@ -1781,6 +1779,11 @@ const NuevaListaDeZonas = {
 	"19-42": new Zona(
 		"Atizapán de Zaragoza, Nicolas Romero, EdoMex",
 		"5527168429",
+		"5"
+	),
+	"19-50": new Zona(
+		"",
+		"",
 		"5"
 	),
 	"19-52": new Zona(
