@@ -811,7 +811,7 @@ const NuevaListaDeZonas = {
 		"9"
 	),
 	"3-35": new Zona(
-		"Cuauhtemoc, Chihuahua",
+		"Cuauhtemoc, Namiquipa, Chihuahua",
 		"6251640219",
 		"6-9"
 	),
@@ -1083,12 +1083,12 @@ const NuevaListaDeZonas = {
 		"6243556000"
 	),
 	"7-55": new Zona(
-		"",
+		"Saltillo, Coahuila",
 		"8443140021",
 		"6"
 	),
 	"7-56": new Zona(
-		"",
+		"Ramos Arizpe, Coahuila",
 		"8444442750"
 	),
 	"7-80": new Zona(
@@ -1111,7 +1111,7 @@ const NuevaListaDeZonas = {
 		"3334960680"
 	),
 	"8-07": new Zona(
-		"Tlaquepaque, Jalisco",
+		"Tlaquepaque, El Salto, Jalisco",
 		"3337780528"
 	),
 	"8-10": new Zona(
@@ -1135,7 +1135,7 @@ const NuevaListaDeZonas = {
 		"3319645903"
 	),
 	"8-20": new Zona(
-		"Tizapan El Alto, Tlajomulco, Jalisco",
+		"Tizapan El Alto, Tlajomulco, Jocotepec, Jalisco",
 		"3314606636"
 	),
 	"8-23": new Zona(
@@ -1280,7 +1280,7 @@ const NuevaListaDeZonas = {
 		"6"
 	),
 	"10-51": new Zona(
-		"Silao, Guanajuato",
+		"Silao, Guanajuato, Guanajuato",
 		"4731170869"
 	),
 	"10-55": new Zona(
@@ -1531,7 +1531,7 @@ const NuevaListaDeZonas = {
 		"Iztapalapa, Cdmx"
 	),
 	"14-66": new Zona(
-		"",
+		"Tláhuac, CdMx",
 		"",
 		"7"
 	),
@@ -1539,7 +1539,9 @@ const NuevaListaDeZonas = {
 		"Xochimilco, Mexico"
 	),
 	"14-68": new Zona(
-		"Milpa Alta, Tláhuac, CdMx"
+		"Milpa Alta, Tláhuac, CdMx",
+		"",
+		"6"
 	),
 	"16-11": new Zona(
 		"Benito Juarez, Cancun, Quintana Roo",
@@ -1695,7 +1697,7 @@ const NuevaListaDeZonas = {
 		"2292101584"
 	),
 	"18-16": new Zona(
-		"Amatlan de los Reyes, Cordoba, Veracruz"
+		"Amatlan de los Reyes, Cordoba, Cuitláhuac, Veracruz"
 	),
 	"18-18": new Zona(
 		"Tlalixcoyan, Veracruz",
@@ -1705,15 +1707,15 @@ const NuevaListaDeZonas = {
 		"Orizaba, Veracruz"
 	),
 	"18-29": new Zona(
-		"Chocaman y Fortin, Veracruz",
+		"Chocaman y Fortin, Cordoba, Veracruz",
 		"2711225107"
 	),
 	"18-34": new Zona(
-		"Atzacan, Rio Blanco, Veracruz",
+		"Atzacan, Rio Blanco, Orizaba, Veracruz",
 		"2721881049"
 	),
 	"18-39": new Zona(
-		"Amatlan de los Reyes, Cordoba, Cortazar, Cuichapa, Veracruz",
+		"Amatlan de los Reyes, Cordoba, Cortazar, Cuichapa, Tezonapa, Veracruz",
 		"2292212106",
 		"5-6"
 	),
@@ -1890,7 +1892,7 @@ const NuevaListaDeZonas = {
 		"7331276119"
 	),
 	"22-21": new Zona(
-		"",
+		"Jiutepec, Morelos",
 		"",
 		"5-7"
 	),
@@ -2022,7 +2024,7 @@ const NuevaListaDeZonas = {
 		"6731202828"
 	),
 	"27-27": new Zona(
-		"Navolato, Culiacán, Sinaloa",
+		"Navolato, Culiacán, Sinaloa, Culiacan, Sinaloa",
 		"6672335377"
 	),
 	"27-28": new Zona(
@@ -2034,12 +2036,13 @@ const NuevaListaDeZonas = {
 		"6674779850"
 	),
 	"27-30": new Zona(
-		"Culiacán, Sinaloa",
+		"Culiacán, Sinaloa, Cualiacan, Sinaloa",
 		"6671429864"
 	),
 	"27-31": new Zona(
 		"Culiacan, Sinaloa",
-		"6676300484"
+		"6676300484",
+		"7"
 	),
 	"27-32": new Zona(
 		"Culiacan, Sinaloa",
